@@ -1,5 +1,5 @@
 # SSL Checker Dev Notes
 
-- Updated: `2026-12-03 09:24:29 UTC`
-- Notes: Cleaned up CLI output formatting for cleaner terminal tables.
+- Updated: `2026-12-04 07:23:26 UTC`
+- Notes: Verified ASN.1 date parsing across standard Let's Encrypt and DigiCert chains.
 - Status: All tests passing.
