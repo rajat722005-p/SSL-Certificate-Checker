@@ -1,5 +1,5 @@
 # SSL Checker Dev Notes
 
-- Updated: `2026-12-16 03:11:20 UTC`
-- Notes: Cleaned up CLI output formatting for cleaner terminal tables.
+- Updated: `2026-12-16 18:22:39 UTC`
+- Notes: Verified SSL context creation with Python 3.12 default ssl module.
 - Status: All tests passing.
