@@ -1,5 +1,5 @@
 # SSL Checker Dev Notes
 
-- Updated: `2026-12-15 04:01:33 UTC`
-- Notes: Tested async socket timeout with slow domains; 5s limit works reliably.
+- Updated: `2026-12-16 03:11:20 UTC`
+- Notes: Cleaned up CLI output formatting for cleaner terminal tables.
 - Status: All tests passing.
