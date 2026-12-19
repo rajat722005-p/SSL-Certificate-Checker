@@ -1,5 +1,5 @@
 # SSL Checker Dev Notes
 
-- Updated: `2026-12-18 08:45:06 UTC`
-- Notes: Checked watchlist load time with 100+ sample domains.
+- Updated: `2026-12-19 08:32:16 UTC`
+- Notes: Tested async socket timeout with slow domains; 5s limit works reliably.
 - Status: All tests passing.
