@@ -1,5 +1,5 @@
 # SSL Checker Dev Notes
 
-- Updated: `2026-12-21 20:27:34 UTC`
-- Notes: Checked watchlist load time with 100+ sample domains.
+- Updated: `2026-12-22 02:24:03 UTC`
+- Notes: Cleaned up CLI output formatting for cleaner terminal tables.
 - Status: All tests passing.
