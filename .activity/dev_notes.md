@@ -1,5 +1,5 @@
 # SSL Checker Dev Notes
 
-- Updated: `2026-12-27 09:25:56 UTC`
+- Updated: `2026-12-28 00:14:14 UTC`
 - Notes: Verified ASN.1 date parsing across standard Let's Encrypt and DigiCert chains.
 - Status: All tests passing.
