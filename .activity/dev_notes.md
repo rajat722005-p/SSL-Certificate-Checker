@@ -1,5 +1,5 @@
 # SSL Checker Dev Notes
 
-- Updated: `2026-12-31 09:51:25 UTC`
-- Notes: Validated SAN wildcard matching against multi-subdomain certs.
+- Updated: `2027-01-01 01:39:13 UTC`
+- Notes: Checked watchlist load time with 100+ sample domains.
 - Status: All tests passing.
