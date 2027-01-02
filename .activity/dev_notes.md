@@ -1,5 +1,5 @@
 # SSL Checker Dev Notes
 
-- Updated: `2027-01-01 10:12:43 UTC`
-- Notes: Tested async socket timeout with slow domains; 5s limit works reliably.
+- Updated: `2027-01-02 01:37:16 UTC`
+- Notes: Validated SAN wildcard matching against multi-subdomain certs.
 - Status: All tests passing.
